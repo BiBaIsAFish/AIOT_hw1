@@ -35,3 +35,12 @@ This document outlines the steps taken to develop the Simple Linear Regression V
 
 -   **Running the Application:** A `run.sh` script was created to simplify the process of installing dependencies and running the application.
 -   **Documentation:** This `steps.md` and a `README.md` were created to provide clear instructions and information about the project.
+
+## Step 7: Deployment
+
+-   **Push to GitHub:** The project was pushed to a GitHub repository.
+-   **Streamlit Community Cloud:** The application was deployed using the Streamlit Community Cloud platform.
+    -   Connected the GitHub repository to Streamlit Cloud.
+    -   Configured the deployment to use the `main` branch and the `app.py` file.
+-   **URL Customization:** The default Streamlit URL was updated to a more descriptive one: `https://aiothw1-lr.streamlit.app/`.
+-   **Update README:** The `README.md` was updated to include the live application link and a Streamlit badge.
